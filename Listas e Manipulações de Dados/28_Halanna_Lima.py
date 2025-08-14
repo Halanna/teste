@@ -1,0 +1,14 @@
+listaNumerosInteiros = []
+resposta = True
+
+while resposta == True :
+    listaNumerosInteiros.append(int(input("Digite algum número para adicionar a lista: ")))
+    resposta = input ("Deseja continuar adicionando? (1-sim 2-não): ")
+
+    if resposta == "1":
+        resposta = True
+        continue
+    else:
+        resposta = False
+
+print(f"Os números adicionados nessa lista em ordem crescente é: {sorted(listaNumerosInteiros)}")
